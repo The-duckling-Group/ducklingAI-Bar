@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ducklingAI Bar Daemon
+Comment=Keeps ducklingAI Bar ready for instant Alt+Space activation
+Exec=/usr/bin/ducklingai-bar --daemon
+Icon=duckling
+Terminal=false
+X-KDE-autostart-after=panel
+OnlyShowIn=KDE;

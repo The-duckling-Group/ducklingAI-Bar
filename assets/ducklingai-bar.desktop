@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=ducklingAI Bar
+GenericName=Quick-Access Local AI
+Comment=Native quick-access AI interface for ducklingOS (Alt+Space)
+Exec=/usr/bin/ducklingai-bar --toggle
+Icon=duckling
+Terminal=false
+Categories=Utility;Qt;KDE;
+Keywords=AI;Assistant;ducklingAI;ducklingOS;Local;
+StartupNotify=false
